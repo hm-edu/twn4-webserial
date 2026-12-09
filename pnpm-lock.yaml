@@ -31,8 +31,8 @@ importers:
         specifier: ^19
         version: 19.3.0(@types/react@19.3.3)
       '@types/web':
-        specifier: ^0.0.368
-        version: 0.0.368
+        specifier: ^0.0.369
+        version: 0.0.369
       babel-plugin-react-compiler:
         specifier: 1.0.0
         version: 1.0.0
@@ -543,8 +543,8 @@ packages:
   '@types/react@19.3.3':
     resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
-  '@types/web@0.0.368':
-    resolution: {integrity: sha512-002m3+xgOrXeJCuB2oRFRItsf3jem2QqPUv4yinJND8hddcnTa/Kdz5DRRMP4MGvqgywRLMsriM3YdVm2UU/HA==}
+  '@types/web@0.0.369':
+    resolution: {integrity: sha512-X6kzi1UGKJJ1QuvkRcpWUfjc3M++sM9iHEZe9epcZR9pj4UH5Ecqrkya8ngVqLzE64MxECLe100/D3NTsn15TA==}
 
   '@typescript-eslint/eslint-plugin@8.74.0':
     resolution: {integrity: sha512-z3KXk1+Vm+d82ZRplOoC89ho4Rf1da5ju6sx8//92GnN532U62DGPjECXkkVqtYzIv0zoJlpO39SX2Z9tk6LVw==}
@@ -2381,7 +2381,7 @@ snapshots:
     dependencies:
       csstype: 3.2.4
 
-  '@types/web@0.0.368': {}
+  '@types/web@0.0.369': {}
 
   '@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0)(typescript@7.0.2))(eslint@10.16.0)(typescript@7.0.2)':
     dependencies:
